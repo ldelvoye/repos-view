@@ -67,3 +67,7 @@ Then reload the window. State comes live from the built-in `vscode.git`
 extension: no shelling out to git, no polling.
 
 To remove it: Extensions view → Repos → Uninstall.
+
+## Development
+
+There is no build step: edit `extension.js`, bump the version, run `package.sh`, reinstall.
