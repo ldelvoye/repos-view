@@ -66,4 +66,6 @@ cursor --install-extension repos-view-<version>.vsix   # or: code --install-exte
 Then reload the window. State comes live from the built-in `vscode.git`
 extension: no shelling out to git, no polling.
 
+The packaged `.vsix` lands next to `package.sh`; older versions can be deleted freely.
+
 To remove it: Extensions view → Repos → Uninstall.
